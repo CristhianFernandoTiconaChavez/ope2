@@ -1,0 +1,10 @@
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+streamlit
+tqdm
+pulp
+scikit-learn
+category_encoders
